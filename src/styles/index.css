@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-lauk-50: #fef7ed;
+  --color-lauk-100: #fdedd6;
+  --color-lauk-200: #fad9ac;
+  --color-lauk-300: #f7bd77;
+  --color-lauk-400: #f39c43;
+  --color-lauk-500: #f07f1c;
+  --color-lauk-600: #e26213;
+  --color-lauk-700: #bb490f;
+  --color-lauk-800: #943a14;
+  --color-lauk-900: #783113;
+  --color-pandan-50: #f0fdf4;
+  --color-pandan-100: #dcfce7;
+  --color-pandan-500: #22c55e;
+  --color-pandan-600: #16a34a;
+  --color-pandan-700: #15803d;
+}
+
+html {
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
