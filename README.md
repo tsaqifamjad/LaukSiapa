@@ -1,4 +1,4 @@
-# KongsiLauk 🍛
+# LaukSiapa 🍛
 
 Smart Malaysian food bill-splitting — split mamak and restaurant bills fairly, without the math headache.
 

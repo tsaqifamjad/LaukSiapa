@@ -1,8 +1,8 @@
 {
-  "name": "kongsilauk",
+  "name": "lauksiapa",
   "private": true,
   "version": "0.1.0",
-  "description": "KongsiLauk — smart Malaysian food bill splitting",
+  "description": "LaukSiapa — smart Malaysian food bill splitting",
   "type": "module",
   "scripts": {
     "dev": "vite",
